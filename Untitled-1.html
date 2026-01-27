@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>portofolio saya</title>
+    <head>
+    <style>
+        .highlight {
+            background-color: rgb(231, 201, 68);
+            font-weight: bold;
+            text-align: center;
+        }
+        .warna {
+            
+            background-color: white;
+        }
+        #home {
+            background-color: rgb(255, 255, 255);
+            color: rgb(0, 0, 0);
+            padding: 20px;
+            text-align: center;
+            font-family: Georgia, 'Times New Roman', Times, serif ;
+        }
+        #about {
+            background-color: rgb(255, 255, 255);
+            color: rgb(0, 0, 0);
+            padding: 20px;
+            text-align: center;
+            font-family: Georgia, 'Times New Roman', Times, serif ;
+            
+        }
+        p {
+            color:rgb(0, 0, 0);
+            font-size: 20px;
+        }
+        /* semua <a> di dalam <nav> */
+            nav a {
+                color: rgb(6, 32, 180);
+            }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+</head>
+<body>
+    <!-- Header dengan navigas-->
+    <header>
+        <h1 class="highlight">Raihan</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#project">Project</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Hero section -->
+    <main>
+        <section id="home">
+            <h1>Halo, saya <span>[Raihan Irbabul Lubab]</span></h1>
+            <p>saya seorang siswa smk n tembarak</p>
+            <a href="#contact">Hubungi saya</a>
+        </section>
+        <!-- About section -->
+         <section id="about">
+            <h2>Tentang saya</h2>
+        <div>
+                <img src="c:\Users\LAB 1\Downloads\menteri-keuangan-purbaya-yudhi-sadewa-saat-konferensi-pers-a-twic.jpg" alt="Foto profil">
+            <div>
+            <p>halo! saya [raihan irbabul lubab], siswa smk jurusan rpl yang passionate dalam web development</p>
+            <p>saya senang belajar teknologi baru dan membuat project yang berguna untuk masyarakat.</p>
+            </div>
+        </div>
+         </section>
+
+    <!-- skills section -->
+     <section id="skilss">
+        <h2 class="warna">Skills Saya</h2>
+        <div>
+            <div>
+                <h3>HTML</h3>
+                <p>Beginner</p>
+            </div>
+             <div>
+                <h3>CSS</h3>
+                <p>Beginner</p>
+            </div>
+             <div>
+                <h3>JavaScript</h3>
+                <p>Beginner</p>
+            </div>
+        </div>
+     </section>
+     <!-- project section -->
+      <section id="projects">
+        <h2 class="warna">Projects</h2>
+        <div>
+            <article>
+                <h3>Project 1: Portofolio website</h3>
+                <p>Website portofolio pribadi menggunakan html & css</p>
+                <a href="#">Lihat project</a>
+            </article>
+            <article>
+                <h3>Project 2: Landing Page</h3>
+                <p>Landing page untuk produk digital</p>
+                <a href="#">Lihat project</a>
+            </article>
+        </div>
+      </section>
+      <!-- contact section -->
+       <section id="contact">
+        <h2 class="warna">Hubungi saya</h2>
+        <form class="highlight">
+            <div>
+                <label for="nama">Nama</label><br>
+                <input type="text" id="nama" name="nama" placeholder="Masukan nama" required>
+            </div>
+           <div>
+                <label for="email">Email</label><br>
+                <input type="email" id="email" name="email" placeholder="Masukan email" required>
+            </div>
+           <div>
+                <label for="pesan">Pesan</label><br>
+                <textarea id="pesan" name="pesan" rows="5" placeholder="Tulisan pesan anda..." required></textarea>
+            </div>
+            <button type="submit">Kirim pesan</button>
+        </form>
+       </section>
+    </main>
+    <!--footer-->
+    <footer class="highlight">
+        <p>&copy; 2026 [raihan irbabul lubab]. ALL Rights Reserved</p>
+        <div>
+            <a href="" target="_blank">Github</a><br>
+            <a href="" target="_blank">Instagram</a><br>
+            <a href="">Email</a>
+        </div>
+    </footer>
+</body>
+</html>
