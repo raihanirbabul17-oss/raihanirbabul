@@ -1,10 +1,10 @@
-// Bagian HTML dipisah ke folder includes agar mudah diedit satu per satu.
+// Bagian HTML dimuat langsung dari folder utama.
 const parts = [
-  ["site-header", "includes/header.html"], ["section-home", "includes/home.html"],
-  ["section-about", "includes/about.html"], ["section-skills", "includes/skills.html"],
-  ["section-education", "includes/education.html"], ["section-experience", "includes/experience.html"],
-  ["section-projects", "includes/projects.html"], ["section-certificates", "includes/certificates.html"],
-  ["section-contact", "includes/contact.html"], ["site-footer", "includes/footer.html"]
+  ["site-header", "header.html"], ["section-home", "home.html"],
+  ["section-about", "about.html"], ["section-skills", "skills.html"],
+  ["section-education", "education.html"], ["section-experience", "experience.html"],
+  ["section-projects", "projects.html"], ["section-certificates", "certificates.html"],
+  ["section-contact", "contact.html"], ["site-footer", "footer.html"]
 ];
 
 async function loadParts() {
